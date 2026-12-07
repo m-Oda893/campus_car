@@ -62,10 +62,13 @@ par exemple `demo_chauffeur` et `demo_passager`. Voir le README du backend.
 ## Captures d'écran
 
 <p>
-  <img src="docs/screenshots/recherche.png" width="200" />
-  <img src="docs/screenshots/publication.png" width="200" />
-  <img src="docs/screenshots/reservation.png" width="200" />
-  <img src="docs/screenshots/notifications.png" width="200" />
+   <img src="docs/screenshots/recherche.jpeg" width="200" />
+  <img src="docs/screenshots/publication.jpeg" width="200" />
+  <img src="docs/screenshots/reservation.jpeg" width="200" />
+  <img src="docs/screenshots/notifications.jpeg" width="200" />
+  <img src="docs/screenshots/signalement.jpeg" width="200" />
+  <img src="docs/screenshots/permis.jpeg" width="200" />
+  <img src="docs/screenshots/note.jpeg" width="200" />
 </p>
 
 ## Auteure
